@@ -7,6 +7,13 @@ Imagification is a Streamlit-based Image Generation Chatbot that transforms text
 Users can enter a prompt, choose an artistic style, and generate unique AI-created images directly within the web application. The project demonstrates the integration of Generative AI APIs with a user-friendly frontend while following best practices such as environment variable management and modular project structure.
 
 ---
+## 🌐 Live Demo
+
+Streamlit app Deployment:
+
+```
+https://imagegenerationchatbot-tbycgpzk9p8369v9vverwg.streamlit.app/
+```
 
 ## Features
 
