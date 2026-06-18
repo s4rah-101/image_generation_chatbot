@@ -1,8 +1,8 @@
-# 🎨 Khayal AI – Image Generation Chatbot
+# 🎨 Imagification – Image Generation Chatbot
 
 ## Overview
 
-Khayal AI is a Streamlit-based Image Generation Chatbot that transforms text prompts into AI-generated artwork using a text-to-image generation model.
+Imagification is a Streamlit-based Image Generation Chatbot that transforms text prompts into AI-generated artwork using a text-to-image generation model.
 
 Users can enter a prompt, choose an artistic style, and generate unique AI-created images directly within the web application. The project demonstrates the integration of Generative AI APIs with a user-friendly frontend while following best practices such as environment variable management and modular project structure.
 
